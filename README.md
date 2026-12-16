@@ -17,10 +17,11 @@ My top 3 skills are:
 
 My projects:
 - 🧰 [Kopi Tools](https://kopitools.link): personal productivity tools (goals, agenda, notes, media) on a shared AWS serverless backend.
-- 📚 [AWS Cert Study](https://arquitechthor.github.io/aws-trainer/): study notes and original practice questions for AWS certifications, by service and category ([source](https://github.com/arquitechthor/aws-trainer)).
+- 📚 [AWS Trainer](https://arquitechthor.github.io/aws-trainer/): study notes and original practice questions for AWS certifications, by service and category ([source](https://github.com/arquitechthor/aws-trainer)).
 - 🕸️ [Tech Trainer](https://arquitechthor.github.io/tech-trainer/): interactive map of the technologies of a Software Engineer, a web of areas, blocks and topics with study notes and per-topic quizzes ([source](https://github.com/arquitechthor/tech-trainer)).
 - ♟️ [Kopi Chess](https://github.com/arquitechthor/kopi-chess): open source educational project in chess and code. Play against five bots in your browser and get a move-by-move review of every game, all running locally with Docker.
 - 🤖 [Prompt Quest](https://github.com/arquitechthor/prompt-quest): agent arena where each player's strategy is a natural-language prompt, compiled by an LLM on Amazon Bedrock into a policy that a deterministic engine runs in battle-royale matches of up to 16 agents.
-- 🛠️ [Dev Tools](https://arquitechthor.github.io/dev-tools/): everyday developer utilities that run entirely in your browser, with no server, cookies or third-party code. First one: a JSON formatter with clear error messages that keeps large numbers exact ([source](https://github.com/arquitechthor/dev-tools)).
+- 🧰 [JSON Formatter](https://arquitechthor.github.io/json-formatter/): format, minify and validate JSON in your browser, with clear error messages in Spanish and large numbers kept exact ([source](https://github.com/arquitechthor/json-formatter)).
+- 😀 [Emojis](https://arquitechthor.github.io/emojis/): every Unicode emoji to copy and paste, with Spanish names, skin tones and its code for HTML, CSS, JavaScript, Java or Python ([source](https://github.com/arquitechthor/emojis)).
 
 Feel free to contact me on [LinkedIn](https://www.linkedin.com/in/guzman6001/).
